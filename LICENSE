@@ -1,19 +1,20 @@
-AutoDJ для VirtualDJ. Условия использования
+Kingpin для VirtualDJ. Условия использования
 Copyright (c) 2026 ex1-pro. Все права защищены.
 
 Можно бесплатно:
-- скачивать AutoDJ с официальной страницы https://github.com/ex1-pro/autodj-for-virtualdj
+- скачивать Kingpin с официальной страницы https://github.com/ex1-pro/kingpin-for-virtualdj
 - устанавливать его и пользоваться им, в том числе на мероприятиях.
 
 Без письменного разрешения автора нельзя:
-- продавать AutoDJ или брать деньги за доступ к нему;
+- продавать Kingpin или брать деньги за доступ к нему;
 - выдавать его за свой проект, убирать или менять имя автора;
 - изменять программу или её код и делать на их основе другие программы;
 - копировать код, целиком или частями, в другие проекты;
 - выкладывать программу или код в других местах. Делитесь ссылкой на официальную страницу.
 
-Шрифты Unbounded и Onest внутри программы распространяются по своей лицензии,
-SIL Open Font License 1.1: https://openfontlicense.org. Условия выше на них не действуют.
+Шрифты Unbounded, Onest и Manufacturing Consent внутри программы распространяются по своей лицензии,
+SIL Open Font License 1.1: https://openfontlicense.org. Звуки для переходов взяты с сайта MixClap, где они
+указаны как CC0. Условия выше на шрифты и эти звуки не действуют.
 
 Эти условия не ограничивают права, которые даёт закон или правила GitHub.
 
@@ -22,22 +23,26 @@ SIL Open Font License 1.1: https://openfontlicense.org. Условия выше 
 
 ---
 
-AutoDJ for VirtualDJ. Terms of use
+Kingpin for VirtualDJ. Terms of use
 Copyright (c) 2026 ex1-pro. All rights reserved.
 
-You may, free of charge, download AutoDJ from the official page above, install it
+You may, free of charge, download Kingpin from the official page above, install it
 and use it, including at events.
 
-Without the author's written permission you may not: sell AutoDJ or charge for
+Without the author's written permission you may not: sell Kingpin or charge for
 access to it; present it as your own or remove or change the author's name; modify
 the program or its code or create derivative works; copy the code, in whole or in
 part, into other projects; redistribute the program or its code elsewhere (share
 a link to the official page instead).
 
-The embedded fonts Unbounded and Onest are licensed under the SIL Open Font License
+The embedded fonts Unbounded, Onest and Manufacturing Consent are licensed under the SIL Open Font License
 1.1 (https://openfontlicense.org); the terms above do not apply to them.
 
 These terms do not limit rights granted by law or by the GitHub Terms of Service.
 
 The software is provided "as is", without warranty of any kind. To the extent
 permitted by law, the author is not liable for any damages arising from its use.
+
+The embedded transition sounds (risers, impacts, downlifters) come from
+https://www.mixclap.com/en/blog/transition-sound-effects, which lists them as CC0 1.0.
+The Kingpin terms do not apply to those sounds.
