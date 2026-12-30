@@ -13,8 +13,7 @@ Copyright (c) 2026 ex1-pro. Все права защищены.
 - выкладывать программу или код в других местах. Делитесь ссылкой на официальную страницу.
 
 Шрифты Unbounded, Onest и Manufacturing Consent внутри программы распространяются по своей лицензии,
-SIL Open Font License 1.1: https://openfontlicense.org. Звуки для переходов взяты с сайта MixClap, где они
-указаны как CC0. Условия выше на шрифты и эти звуки не действуют.
+SIL Open Font License 1.1: https://openfontlicense.org. Условия выше на них не действуют.
 
 Эти условия не ограничивают права, которые даёт закон или правила GitHub.
 
@@ -42,7 +41,3 @@ These terms do not limit rights granted by law or by the GitHub Terms of Service
 
 The software is provided "as is", without warranty of any kind. To the extent
 permitted by law, the author is not liable for any damages arising from its use.
-
-The embedded transition sounds (risers, impacts, downlifters) come from
-https://www.mixclap.com/en/blog/transition-sound-effects, which lists them as CC0 1.0.
-The Kingpin terms do not apply to those sounds.
