@@ -12,6 +12,9 @@ Copyright (c) 2026 ex1-pro. Все права защищены.
 - копировать код, целиком или частями, в другие проекты;
 - выкладывать программу или код в других местах. Делитесь ссылкой на официальную страницу.
 
+Шрифты Unbounded и Onest внутри программы распространяются по своей лицензии,
+SIL Open Font License 1.1: https://openfontlicense.org. Условия выше на них не действуют.
+
 Эти условия не ограничивают права, которые даёт закон или правила GitHub.
 
 Программа предоставляется "как есть", без каких-либо гарантий. Автор не отвечает
@@ -30,6 +33,9 @@ access to it; present it as your own or remove or change the author's name; modi
 the program or its code or create derivative works; copy the code, in whole or in
 part, into other projects; redistribute the program or its code elsewhere (share
 a link to the official page instead).
+
+The embedded fonts Unbounded and Onest are licensed under the SIL Open Font License
+1.1 (https://openfontlicense.org); the terms above do not apply to them.
 
 These terms do not limit rights granted by law or by the GitHub Terms of Service.
 
